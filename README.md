@@ -20,6 +20,7 @@ Currently working as a fully-remote [AI Engineering Principal](https://smcleod.n
 From [smcleod.net](https://smcleod.net)
 
 <!-- BLOG-POST-LIST:START -->
+- [Dual 5K 165Hz Monitors on an M5 Max MacBook Pro](https://smcleod.net/2026/12/dual-5k-165hz-monitors-on-an-m5-max-macbook-pro/)
 - [OpenSpeccer - OpenSpec Dashboard](https://smcleod.net/2026/10/openspeccer-openspec-dashboard/)
 - [Writing and Reviewing Agent Skills - Common Pitfalls](https://smcleod.net/2026/07/writing-and-reviewing-agent-skills-common-pitfalls/)
 - [Measuring Model Quantisation Quality with KL Divergence](https://smcleod.net/2026/04/measuring-model-quantisation-quality-with-kl-divergence/)
@@ -34,7 +35,6 @@ From [smcleod.net](https://smcleod.net)
 - [Vibe Coding vs Agentic Coding](https://smcleod.net/2025/06/vibe-coding-vs-agentic-coding/)
 - [My Plan, Document, Act, Review flow for Agentic Software Development](https://smcleod.net/2025/04/my-plan-document-act-review-flow-for-agentic-software-development/)
 - [LLM Sampling Parameters Guide](https://smcleod.net/2025/04/llm-sampling-parameters-guide/)
-- [Getting Started with Agentic Systems - Developer Learning Paths](https://smcleod.net/2025/04/getting-started-with-agentic-systems-developer-learning-paths/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
